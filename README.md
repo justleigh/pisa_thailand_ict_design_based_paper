@@ -41,6 +41,6 @@ Original code distributed in this repository is licensed under the MIT License (
 
 ## Citation
 
-Pearson, L. *Beyond ICT Access and Use: Design-Based Evidence on Student Achievement in Thailand from PISA 2022*. Manuscript and accompanying research code.
+Pearson, L. (2026). *Beyond ICT Access and Use: Design-Based Evidence on Student Achievement in Thailand from PISA 2022 — Research Code* (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24856552
 
-Publication and version-specific archive details will be added when available.
+The [archived release v1.0.0](https://doi.org/10.5281/zenodo.24856552) was published on 5 December 2026. Please cite this version-specific DOI when referring to the archived materials. Journal publication details will be added when available.
