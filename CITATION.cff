@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite it using the metadata in this file."
+title: "Beyond ICT Access and Use: Design-Based Evidence on Student Achievement in Thailand from PISA 2022 — Research Code"
+type: software
+authors:
+  - family-names: Pearson
+    given-names: Leigh
+    orcid: "https://orcid.org/0009-0006-4004-7120"
+repository-code: "https://github.com/justleigh/pisa_thailand_ict_design_based_paper"
+license: MIT
